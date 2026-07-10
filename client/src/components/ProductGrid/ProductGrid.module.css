@@ -1,0 +1,295 @@
+/* ProductGrid.module.css - SENSE Theme Styles */
+
+.collectionPage {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #EDF4E6;
+}
+
+/* Collection Header */
+.collectionHeader {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.collectionTitle {
+  font-size: 2.5rem;
+  color: #3C5919;
+  margin-bottom: 8px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.productCount {
+  color: #5a7a2e;
+  font-size: 0.95rem;
+}
+
+/* Controls Section */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #d4e1c5;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  padding: 8px 20px;
+  background: transparent;
+  border: 1px solid #3C5919;
+  color: #3C5919;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.filterBtn:hover {
+  background-color: #3C5919;
+  color: #EDF4E6;
+}
+
+.filterBtn.active {
+  background-color: #3C5919;
+  color: #EDF4E6;
+}
+
+/* Sort */
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sort label {
+  color: #3C5919;
+  font-size: 0.9rem;
+}
+
+.sortSelect {
+  padding: 8px 16px;
+  border: 1px solid #3C5919;
+  background: white;
+  color: #3C5919;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.sortSelect:focus {
+  outline: 2px solid #3C5919;
+  outline-offset: 2px;
+}
+
+/* Product Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+/* Product Card */
+.productCard {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.productCard:hover {
+  transform: translateY(-4px);
+}
+
+/* Image Container */
+.imageContainer {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background-color: white;
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
+
+.productImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.productCard:hover .productImage {
+  transform: scale(1.05);
+}
+
+/* Badges */
+.badges {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 2;
+}
+
+.badge {
+  background-color: #3C5919;
+  color: #EDF4E6;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.saleBadge {
+  background-color: #c73e1d;
+}
+
+/* Quick View Button */
+.quickView {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background-color: #3C5919;
+  color: #EDF4E6;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  opacity: 0;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.imageContainer:hover .quickView {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.quickView:hover {
+  background-color: #2d4413;
+}
+
+/* Product Info */
+.productInfo {
+  padding: 0 4px;
+}
+
+.category {
+  color: #5a7a2e;
+  font-size: 0.85rem;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.productName {
+  color: #3C5919;
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+/* Pricing */
+.priceContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price {
+  color: #3C5919;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.salePrice {
+  color: #c73e1d;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.originalPrice {
+  color: #8a8a8a;
+  font-size: 0.95rem;
+  text-decoration: line-through;
+}
+
+/* No Results */
+.noResults {
+  text-align: center;
+  padding: 80px 20px;
+  color: #5a7a2e;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .collectionTitle {
+    font-size: 2rem;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filters {
+    width: 100%;
+  }
+
+  .filterBtn {
+    flex: 1;
+    min-width: calc(50% - 6px);
+    text-align: center;
+  }
+
+  .sort {
+    width: 100%;
+  }
+
+  .sortSelect {
+    flex: 1;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .quickView {
+    font-size: 0.8rem;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

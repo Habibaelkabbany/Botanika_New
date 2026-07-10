@@ -1,0 +1,45 @@
+/* ProductDetail.module.css - Page Level Styles */
+
+.productPage {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #edf4e6;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  font-size: 0.85rem;
+  color: #5a7a2e;
+}
+
+.breadcrumbs a {
+  color: #3c5919;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.breadcrumbs a:hover {
+  opacity: 0.7;
+}
+
+.breadcrumbs span:last-child {
+  color: #5a7a2e;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .breadcrumbs {
+    font-size: 0.75rem;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .productPage {
+    padding: 12px;
+  }
+}

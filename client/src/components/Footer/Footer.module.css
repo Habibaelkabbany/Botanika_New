@@ -1,0 +1,82 @@
+.footerMain{
+    background-color: #3C5919;
+    padding-bottom: 2%;
+    width: 100%;
+}
+
+.footerMenus{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-self: center;
+    flex-wrap: wrap;
+    color:#EDF4E6;
+    padding-bottom: 2%;
+}
+.footerSocials{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-self: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-bottom: 2%;
+}
+.footerSocials img{
+    width: 24px;
+}
+
+/* Medium screens: reduce gap */
+@media (max-width: 900px) {
+  .footerMenus {
+    gap: 4rem;
+  }
+}
+
+/* Small / mobile screens: compact spacing and center */
+@media (max-width: 600px) {
+  .footerMenus {
+    gap: 1rem;
+    padding-bottom: 1.5%;
+    justify-content: center;
+  }
+}
+
+/* Extra-small screens: stack vertically for best legibility */
+@media (max-width: 420px) {
+  .footerMenus {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: center;
+  }
+}
+.footerMenuCategories{
+    display: flex;
+    flex-direction: column;
+    /* colgap: 8px; */
+   
+}
+
+ul {
+  list-style-type: none;
+  
+}
+.footerPolicies{
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 12px;
+    margin-top: 20px;
+    padding-top: 2%;
+    /* border-top:1px solid #edf4e6b9 ; */
+    
+    box-shadow: 0 -0.1px 0 0 #edf4e6b9; /* 0.5px “border” */
+
+}
+.footerPolicies a {
+  color: inherit;        /* inherit the parent text color */
+  text-decoration: none; /* remove underline */
+}
+
+.footerPolicies a:hover {
+  text-decoration: underline; /* underline only on hover */
+}

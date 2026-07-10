@@ -1,0 +1,339 @@
+/* Home.module.css - SENSE Theme Botanika Homepage */
+
+.homepage {
+  background-color: #edf4e6;
+  min-height: 100vh;
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+.hero {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.heroContent {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(450px, 60vh, 650px);
+  flex-wrap: wrap;
+}
+
+.heroImage {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 65%;
+  height: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.heroImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.heroText {
+  position: relative;
+  z-index: 2;
+  background-color: #3c5919;
+  padding: 60px 50px;
+  border-radius: 24px;
+  color: #edf4e6;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0 0 24px 0;
+  color: #edf4e6;
+}
+
+.heroSubtitle {
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+  line-height: 1.6;
+  margin: 0 0 32px 0;
+  color: #d4e1c5;
+}
+
+.shopNowBtn {
+  background-color: #edf4e6;
+  color: #3c5919;
+  border: none;
+  padding: 16px 40px;
+  font-size: 1rem;
+  font-weight: 900;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+}
+
+.shopNowBtn:hover {
+  background-color: #edf4e6c8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================
+   CATEGORIES SECTION
+   ======================================== */
+.categoriesSection {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 400;
+  color: #3c5919;
+  margin-bottom: clamp(32px, 5vw, 48px);
+  letter-spacing: 0.5px;
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.categoryCard {
+  background: white;
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.categoryCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(60, 89, 25, 0.1);
+  border-color: #3c5919;
+}
+
+.categoryImage {
+  height: 200px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.categoryImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.categoryName {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #3c5919;
+  margin: 0 0 8px 0;
+}
+
+.categoryDesc {
+  font-size: 0.95rem;
+  color: #5a7a2e;
+  margin: 0;
+}
+
+/* ========================================
+   FEATURED PRODUCTS SECTION
+   ======================================== */
+.featuredSection {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  /* background-color: white; */
+  border-radius: 32px;
+  margin-bottom: 60px;
+}
+
+.viewAllContainer {
+  text-align: center;
+  margin-top: 48px;
+}
+
+.viewAllBtn {
+  background-color: white;
+  color: #3c5919;
+  border: 2px solid #3c5919;
+  padding: 14px 36px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.viewAllBtn:hover {
+  background-color: #3c5919;
+  color: #edf4e6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(60, 89, 25, 0.2);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 1024px) {
+  .heroImage {
+    width: 60%;
+  }
+
+  .heroText {
+    padding: 48px 40px;
+    max-width: 480px;
+  }
+
+  .categoriesGrid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .heroContent {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .heroImage {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    margin-bottom: 0;
+    order: 1;
+  }
+
+  .heroText {
+    width: 100%;
+    max-width: 100%;
+    margin-top: -30px;
+    padding: 40px 32px;
+    border-radius: 24px 24px 0 0;
+    order: 2;
+  }
+
+  .categoriesGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 30px 16px;
+  }
+
+  .heroImage {
+    height: 350px;
+  }
+
+  .heroText {
+    padding: 36px 28px;
+    margin-top: -35px;
+  }
+
+  .shopNowBtn {
+    padding: 14px 32px;
+  }
+
+  .categoriesSection,
+  .featuredSection {
+    padding: 50px 16px;
+  }
+
+  .categoriesGrid {
+    gap: 16px;
+  }
+
+  .categoryCard {
+    padding: 24px 16px;
+  }
+
+  .categoryImage {
+    height: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 20px 12px;
+  }
+
+  .heroImage {
+    height: 300px;
+    border-radius: 16px;
+  }
+
+  .heroText {
+    padding: 28px 20px;
+    margin-top: -25px;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .heroSubtitle {
+    margin-bottom: 24px;
+  }
+
+  .shopNowBtn {
+    padding: 14px 28px;
+    font-size: 0.95rem;
+    width: 100%;
+  }
+
+  .categoriesSection {
+    padding: 40px 12px;
+  }
+
+  .categoriesGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .categoryCard {
+    padding: 20px 16px;
+  }
+
+  .categoryImage {
+    height: 120px;
+    margin-bottom: 16px;
+  }
+
+  .categoryName {
+    font-size: 1.15rem;
+  }
+
+  .categoryDesc {
+    font-size: 0.9rem;
+  }
+
+  .featuredSection {
+    border-radius: 20px;
+    padding: 40px 12px;
+  }
+
+  .viewAllBtn {
+    width: 100%;
+    padding: 14px 28px;
+  }
+}

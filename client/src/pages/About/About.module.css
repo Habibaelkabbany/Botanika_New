@@ -1,0 +1,26 @@
+.mainAbout{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    color: #3C5919;
+}
+.aboutTitle{
+    font-size: 2.25rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.aboutText{
+    max-width: 75%;
+    text-align: justify;
+    font-size: 18px;
+    line-height: 1.6;
+    padding-top: 10px;
+}
+@media screen and (max-width: 768px) {
+    .aboutText {
+        max-width: 90%;
+        font-size: 16px;
+    }
+}

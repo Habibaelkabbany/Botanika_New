@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.420b0970.css",
+    "main.js": "/static/js/main.978905f8.js",
+    "static/js/453.eca5f793.chunk.js": "/static/js/453.eca5f793.chunk.js",
+    "static/media/All lip oils ORIG.jpg": "/static/media/All lip oils ORIG.743df4ae3d3c46d725bb.jpg",
+    "static/media/Untitled design.png": "/static/media/Untitled design.8c8065dfd3cca7230b24.png",
+    "static/media/hero image.png": "/static/media/hero image.ede32ea8805a9ea5805e.png",
+    "static/media/eau de toilette all.png": "/static/media/eau de toilette all.c031f43908be82ce10ea.png",
+    "static/media/botanikaLogo.jpg": "/static/media/botanikaLogo.543586520ca4b965baf4.jpg",
+    "static/media/search.png": "/static/media/search.38a3386a6bb41ba440fb.png",
+    "index.html": "/index.html",
+    "main.420b0970.css.map": "/static/css/main.420b0970.css.map",
+    "main.978905f8.js.map": "/static/js/main.978905f8.js.map",
+    "453.eca5f793.chunk.js.map": "/static/js/453.eca5f793.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.420b0970.css",
+    "static/js/main.978905f8.js"
+  ]
+}
